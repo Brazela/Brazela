@@ -60,7 +60,19 @@ I'm based in Kota Kinabalu and mostly build for the web. I like projects where a
 
 <br>
 
-<img src="assets/h-stats.svg" alt="04 Activity" width="100%">
+<img src="assets/h-creds.svg" alt="04 Credentials" width="100%">
+
+<a href="https://www.credly.com/badges/a5f7f58d-4bf2-49b3-950f-e4fefda9b467"><img src="assets/credential-aws.svg" alt="AWS Academy Graduate, Cloud Foundations training badge, issued April 28, 2025 by Amazon Web Services Training and Certification. Verified on Credly." width="100%"></a>
+
+<div align="center">
+
+[![Verify on Credly](https://img.shields.io/badge/VERIFY_ON-CREDLY-ff652f?style=for-the-badge&labelColor=09131b&logo=credly&logoColor=white)](https://www.credly.com/badges/a5f7f58d-4bf2-49b3-950f-e4fefda9b467)
+
+</div>
+
+<br>
+
+<img src="assets/h-stats.svg" alt="05 Activity" width="100%">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Brazela&theme=codeSTACKr" alt="GitHub profile details" width="100%">
 
