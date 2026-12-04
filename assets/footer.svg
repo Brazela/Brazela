@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Footer: thanks for stopping by the harbour">
+<title>Footer: thanks for stopping by the harbour</title>
+<defs><clipPath id="f"><rect width="1000" height="150" rx="20"/></clipPath>
+<linearGradient id="fs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#09131b"/><stop offset="1" stop-color="#0b1822"/></linearGradient>
+<style>.w1{animation:d 16s linear infinite}.w2{animation:d 11s linear infinite}.w3{animation:d 7s linear infinite}@keyframes d{to{transform:translateX(-400px)}}</style></defs>
+<g clip-path="url(#f)">
+<rect width="1000" height="150" fill="url(#fs)"/>
+<text x="500" y="58" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-style="italic" fill="#f2e8d5">Thanks for stopping by the harbour.</text>
+<text x="500" y="84" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2" fill="#8ea3b5">STATS REFRESH DAILY · BUILT BY HAND, KEPT ALIVE BY GITHUB ACTIONS</text>
+<g class="w1"><path d="M0 104 Q100 97 200 104 T400 104 T600 104 T800 104 T1000 104 T1200 104 T1400 104 V400 H0 Z" fill="#0e2230"/></g>
+<g class="w2"><path d="M0 116 Q100 110 200 116 T400 116 T600 116 T800 116 T1000 116 T1200 116 T1400 116 V400 H0 Z" fill="#0a1824"/></g>
+<g class="w3"><path d="M0 128 Q100 123 200 128 T400 128 T600 128 T800 128 T1000 128 T1200 128 T1400 128 V400 H0 Z" fill="#070f16"/></g>
+</g>
+<rect x=".5" y=".5" width="999" height="149" rx="19.5" fill="none" stroke="#1d3042"/>
+</svg>

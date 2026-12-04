@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 70" width="1000" height="70" role="img" aria-label="Section 02: Toolbox">
+<title>Section 02: Toolbox</title>
+<defs>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#ff652f"/><stop offset=".35" stop-color="#1d3042"/><stop offset="1" stop-color="#1d3042" stop-opacity="0"/></linearGradient>
+<style>
+.g{animation:run 4.5s ease-in-out infinite}
+@keyframes run{0%{transform:translateX(0);opacity:0}15%{opacity:1}75%{opacity:1}100%{transform:translateX(517px);opacity:0}}
+.in{opacity:0;animation:in .8s ease forwards}@keyframes in{to{opacity:1}}
+</style></defs>
+
+<text class="in" x="0" y="46" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#ff652f" letter-spacing="2">02</text>
+<text class="in" x="44" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-style="italic" font-weight="700" fill="#f2e8d5">Toolbox</text>
+<rect x="233" y="38" width="577" height="2" rx="1" fill="url(#ln)"/>
+<rect class="g" x="233" y="37" width="46" height="4" rx="2" fill="#ffc857" opacity="0"/>
+<text class="in" x="1000" y="44" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2.4" fill="#8ea3b5">WHAT I BUILD WITH</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 262" width="480" height="262" role="img" aria-label="Posterang — AI content &amp; publishing system">
+<title>Posterang — AI content &amp; publishing system</title>
+<defs>
+<radialGradient id="g" cx="1" cy="1" r=".8"><stop offset="0" stop-color="#ff652f" stop-opacity=".16"/><stop offset="1" stop-color="#ff652f" stop-opacity="0"/></radialGradient>
+<linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#ff652f"/><stop offset=".5" stop-color="#ffc857"/><stop offset="1" stop-color="#ff652f" stop-opacity="0"/></linearGradient>
+<clipPath id="r"><rect width="480" height="262" rx="16"/></clipPath>
+<style>.sh{animation:sh 5s ease-in-out infinite}@keyframes sh{0%{transform:translateX(-120px)}100%{transform:translateX(520px)}}</style></defs>
+
+<g clip-path="url(#r)">
+<rect width="480" height="262" fill="#0d1923"/>
+<rect width="480" height="262" fill="url(#g)"/>
+<rect width="480" height="3" fill="url(#top)"/>
+<rect class="sh" y="0" width="90" height="3" fill="#fff" opacity=".55"/>
+<text x="28" y="40" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="2.4" fill="#ff652f">01 — FEATURED</text>
+<rect x="399" y="24" width="53" height="22" rx="11" fill="none" stroke="#ffc857" stroke-opacity=".7"/>
+<text x="425.5" y="39" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#ffc857">LIVE</text>
+<text x="28" y="84" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" fill="#f2e8d5">Posterang</text>
+<text x="28" y="108" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#8ea3b5">AI content &amp; publishing system</text>
+<text x="28" y="140" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c4cfd9">AI content &amp; design platform with agentic LLM tool-calling</text><text x="28" y="160" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c4cfd9">and semantic search. Magic Grab lifts objects out of an</text><text x="28" y="180" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c4cfd9">image into editable layers; team editing syncs live, even</text><text x="28" y="200" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#c4cfd9">offline; publishes to Meta &amp; TikTok, imports from Canva.</text>
+<rect x="28" y="216" width="77" height="26" rx="13" fill="#0f1d29" stroke="#274259"/><text x="66.5" y="233" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#f2e8d5">Supabase</text><rect x="113" y="216" width="77" height="26" rx="13" fill="#0f1d29" stroke="#274259"/><text x="151.5" y="233" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#f2e8d5">pgvector</text><rect x="198" y="216" width="77" height="26" rx="13" fill="#0f1d29" stroke="#274259"/><text x="236.5" y="233" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#f2e8d5">Yjs CRDT</text><rect x="283" y="216" width="50" height="26" rx="13" fill="#0f1d29" stroke="#274259"/><text x="308" y="233" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#f2e8d5">SAM3</text><rect x="341" y="216" width="84" height="26" rx="13" fill="#0f1d29" stroke="#274259"/><text x="383" y="233" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#f2e8d5">OAuth 2.0</text>
+</g>
+<rect x=".5" y=".5" width="479" height="261" rx="15.5" fill="none" stroke="#1d3042"/>
+</svg>
