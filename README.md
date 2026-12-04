@@ -63,13 +63,11 @@ I'm an IT undergrad in Kota Kinabalu who mostly builds for the web. I like proje
 
 <img src="assets/h-stats.svg" alt="05 Activity" width="100%">
 
-<img src="profile-summary-card-output/codeSTACKr/0-profile-details.svg" alt="GitHub profile details" width="100%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Brazela&theme=codeSTACKr" alt="GitHub profile details" width="100%">
 
-<img src="profile-summary-card-output/codeSTACKr/1-repos-per-language.svg" alt="Top languages by repo" width="49%"> <img src="profile-summary-card-output/codeSTACKr/2-most-commit-language.svg" alt="Top languages by commit" width="49%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Brazela&theme=codeSTACKr" alt="Top languages by repo" width="49%"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Brazela&theme=codeSTACKr" alt="Top languages by commit" width="49%">
 
-<img src="profile-summary-card-output/codeSTACKr/3-stats.svg" alt="GitHub stats" width="49%"> <img src="profile-summary-card-output/codeSTACKr/4-productive-time.svg" alt="Most productive time of day" width="49%">
-
-<img src="https://raw.githubusercontent.com/Brazela/Brazela/output/snake.svg" alt="Snake eating my contribution graph" width="100%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Brazela&theme=codeSTACKr" alt="GitHub stats" width="49%"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Brazela&theme=codeSTACKr" alt="Most productive time of day" width="49%">
 
 <br>
 
