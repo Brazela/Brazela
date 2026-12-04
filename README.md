@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Nicholas Chia (Brazela): IT student, full-stack and AI builder" width="100%">
+<img src="assets/banner.svg" alt="Nicholas Chia (Brazela), based in Kota Kinabalu, Sabah" width="100%">
 
 <br>
 
@@ -13,9 +13,9 @@
 
 <img src="assets/h-about.svg" alt="01 About" width="100%">
 
-<img src="assets/terminal.svg" alt="Terminal intro: Nicholas Chia, IT undergrad at TAR UMT Sabah, building AI-agent content tools, open to an IT internship" width="100%">
+<img src="assets/terminal.svg" alt="Terminal intro: Nicholas Chia in Kota Kinabalu, building AI-agent content tools, open to an IT internship" width="100%">
 
-I'm an IT undergrad in Kota Kinabalu who mostly builds for the web. I like projects where an AI agent does real work inside a product: tool-calling LLMs, semantic search, and editors that stay in sync between people. I'm looking for an **IT internship**, I'm happy to wear whatever hat is needed, and I stay patient when things get busy.
+I'm based in Kota Kinabalu and mostly build for the web. I like projects where an AI agent does real work inside a product: tool-calling LLMs, semantic search, and editors that stay in sync between people. I'm looking for an **IT internship**, I'm happy to wear whatever hat is needed, and I stay patient when things get busy.
 
 <br>
 
@@ -23,12 +23,17 @@ I'm an IT undergrad in Kota Kinabalu who mostly builds for the web. I like proje
 
 <div align="center">
 
-| | |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,py,java,php,cs,c,cpp&theme=dark&perline=8" alt="TypeScript, JavaScript, Python, Java, PHP, C#, C, C++"> |
-| **Web** | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,threejs&theme=dark&perline=8" alt="React, Next.js, HTML, CSS, Three.js"> |
-| **Data** | <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=dark&perline=8" alt="MySQL, PostgreSQL, Supabase"> |
-| **Ship** | <img src="https://skillicons.dev/icons?i=git,docker,vercel&theme=dark&perline=8" alt="Git, Docker, Vercel"> |
+<img src="assets/lbl-languages.svg" alt="Languages"><br>
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,php,cs,c,cpp&theme=dark&perline=8" alt="TypeScript, JavaScript, Python, Java, PHP, C#, C, C++">
+
+<img src="assets/lbl-web.svg" alt="Web"><br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,threejs&theme=dark&perline=8" alt="React, Next.js, HTML, CSS, Three.js">
+
+<img src="assets/lbl-data.svg" alt="Data"><br>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=dark&perline=8" alt="MySQL, PostgreSQL, Supabase">
+
+<img src="assets/lbl-ship.svg" alt="Ship"><br>
+<img src="https://skillicons.dev/icons?i=git,docker,vercel&theme=dark&perline=8" alt="Git, Docker, Vercel">
 
 ![AI agents](https://img.shields.io/badge/AI-agents-ff652f?style=flat-square&labelColor=09131b)
 ![LLM tool-calling](https://img.shields.io/badge/LLM-tool--calling-ff652f?style=flat-square&labelColor=09131b)
@@ -55,13 +60,7 @@ I'm an IT undergrad in Kota Kinabalu who mostly builds for the web. I like proje
 
 <br>
 
-<img src="assets/h-wins.svg" alt="04 Highlights" width="100%">
-
-<img src="assets/achievements.svg" alt="Highlights: Diploma CGPA 3.96, degree CGPA 3.90, cadet corps president, Computer Science Society committee, IT intern at QL Marine, two AI full-stack products built" width="100%">
-
-<br>
-
-<img src="assets/h-stats.svg" alt="05 Activity" width="100%">
+<img src="assets/h-stats.svg" alt="04 Activity" width="100%">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Brazela&theme=codeSTACKr" alt="GitHub profile details" width="100%">
 
